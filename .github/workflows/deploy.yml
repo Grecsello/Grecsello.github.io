@@ -39,14 +39,14 @@ jobs:
         env:
           GITHUB_PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
      
-      - name: Create the GitHub Pages entry point
-        run: cp ./dist/client/_shell.html ./dist/client/index.html
-      
       - name: Upload the static site
         uses: actions/upload-pages-artifact@v5
         with:
           path: ./dist/client
-
+          name: github-pages-${{ github.run_attempt }}
+          
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
