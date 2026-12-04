@@ -38,8 +38,10 @@ jobs:
         run: bun run build
         env:
           GITHUB_PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+
       - name: Create the GitHub Pages homepage
         run: cp ./dist/client/_shell.html ./dist/client/index.html
+        
       - name: Upload the static site
         uses: actions/upload-pages-artifact@v5
         with:
