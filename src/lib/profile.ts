@@ -11,8 +11,8 @@ export const profile = {
     en: "Electronic & Computer Engineering student",
   } satisfies Localized,
   tagline: {
-    it: "Sono di Pordenone e studio all’Università degli Studi di Trieste. Mi interessa il punto in cui l'hardware incontra il software: sistemi embedded, elettronica digitale e codice che gira vicino al metallo.",
-    en: "I'm from Pordenone and study at the University of Trieste. I'm drawn to the place where hardware meets software: embedded systems, digital electronics and code that runs close to the metal.",
+    it: "Sono di Pordenone, studio all’Università degli Studi di Trieste e lavoro presso Sceniko Escape Room. Mi interessa il punto in cui l'hardware incontra il software: sistemi embedded, elettronica digitale e codice che gira vicino al metallo.",
+    en: "I'm from Pordenone, I study at the University of Trieste and I work at Sceniko Escape Room. I'm drawn to the place where hardware meets software: embedded systems, digital electronics and code that runs close to the metal.",
   } satisfies Localized,
   links: [
     { label: "GitHub", href: "https://github.com/grecsello", handle: "github.com/grecsello" },
